@@ -1,0 +1,23 @@
+# Liste blanche : on ignore tout, puis on réautorise ce qui est à toi
+/*
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/claude.code-workspace
+!/settings.json
+!/requirements.txt
+!/agents/
+!/linkedin/
+!/projects/
+/projects/*/*
+!/projects/*/memory/
+
+# Données personnelles du profil : non versionnées
+/linkedin/entrees/*
+!/linkedin/entrees/.gitkeep
+
+# Sécurité
+.credentials.json
+settings.local.json
+*.key
+.venv/

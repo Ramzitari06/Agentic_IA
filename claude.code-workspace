@@ -1,0 +1,19 @@
+{
+  "folders": [
+    { "name": "⚙️ Config (.claude)", "path": "." },
+    { "name": "🤖 Agent LinkedIn", "path": "agents" },
+    { "name": "💼 LinkedIn", "path": "linkedin" },
+    { "name": "🧠 Mémoire", "path": "projects/c--Users-User--claude/memory" }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "C:\Users\User\.claude\.venv\Scripts\python.exe",
+    "python.terminal.activateEnvironment": true,
+    "files.exclude": {
+      "**/.credentials.json": true, "**/.venv": true, "**/cache": true,
+      "**/backups": true, "**/file-history": true, "**/session-env": true,
+      "**/sessions": true, "**/shell-snapshots": true, "**/telemetry": true,
+      "**/state": true, "**/ide": true, "**/plugins": true, "**/skills": true,
+      "**/*.jsonl": true
+    }
+  }
+}
