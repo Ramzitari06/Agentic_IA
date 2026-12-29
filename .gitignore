@@ -8,6 +8,8 @@
 !/requirements.txt
 !/agents/
 !/linkedin/
+!/revision/
+!/tools/
 !/projects/
 /projects/*/*
 !/projects/*/memory/
@@ -15,6 +17,13 @@
 # Données personnelles du profil : non versionnées
 /linkedin/entrees/*
 !/linkedin/entrees/.gitkeep
+
+# Supports de cours (droits d'auteur) : non versionnés ; les fiches le sont
+/revision/cours/*
+!/revision/cours/.gitkeep
+/revision/td/*
+!/revision/td/.gitkeep
+__pycache__/
 
 # Sécurité
 .credentials.json

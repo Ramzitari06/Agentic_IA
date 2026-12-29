@@ -1,1 +1,1 @@
-- [Env .claude = projet LinkedIn](claude-env-linkedin.md) — venv dédié, dossiers linkedin/, agents Talend archivés
+- [Env .claude = projet LinkedIn](claude-env-linkedin.md) — venv dédié, dossiers linkedin/, agents Talend archivés ; agent révision EHEC M1 (PDF, envoi mail auto, suppression sources)
